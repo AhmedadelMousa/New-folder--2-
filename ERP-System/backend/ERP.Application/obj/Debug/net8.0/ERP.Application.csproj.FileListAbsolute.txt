@@ -1,0 +1,15 @@
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.csproj.AssemblyReference.cache
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.AssemblyInfoInputs.cache
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.AssemblyInfo.cs
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.csproj.CoreCompileInputs.cache
+D:\New folder (2)\ERP-System\backend\ERP.Application\bin\Debug\net8.0\ERP.Application.deps.json
+D:\New folder (2)\ERP-System\backend\ERP.Application\bin\Debug\net8.0\ERP.Application.dll
+D:\New folder (2)\ERP-System\backend\ERP.Application\bin\Debug\net8.0\ERP.Application.pdb
+D:\New folder (2)\ERP-System\backend\ERP.Application\bin\Debug\net8.0\ERP.Domain.dll
+D:\New folder (2)\ERP-System\backend\ERP.Application\bin\Debug\net8.0\ERP.Domain.pdb
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Appl.DD782D7E.Up2Date
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.dll
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\refint\ERP.Application.dll
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ERP.Application.pdb
+D:\New folder (2)\ERP-System\backend\ERP.Application\obj\Debug\net8.0\ref\ERP.Application.dll

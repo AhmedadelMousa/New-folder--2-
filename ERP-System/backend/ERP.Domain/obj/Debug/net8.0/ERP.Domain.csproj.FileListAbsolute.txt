@@ -1,0 +1,11 @@
+D:\New folder (2)\ERP-System\backend\ERP.Domain\bin\Debug\net8.0\ERP.Domain.deps.json
+D:\New folder (2)\ERP-System\backend\ERP.Domain\bin\Debug\net8.0\ERP.Domain.dll
+D:\New folder (2)\ERP-System\backend\ERP.Domain\bin\Debug\net8.0\ERP.Domain.pdb
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.AssemblyInfoInputs.cache
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.AssemblyInfo.cs
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.csproj.CoreCompileInputs.cache
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.dll
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\refint\ERP.Domain.dll
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ERP.Domain.pdb
+D:\New folder (2)\ERP-System\backend\ERP.Domain\obj\Debug\net8.0\ref\ERP.Domain.dll
